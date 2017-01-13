@@ -26,6 +26,7 @@ What makes cronsense unique?
   - uid and username / gid and group name
   - parent PID, cronsense PID, child process PID
   - All environment variables (same as cron already provides in `X-Cron-Env` mail headers)
+- Sends emails if exit code is non-zero. By comparison, the default behaviour for cron is to ignore exit code and only look at stdout/stderr. Yes that's right, you can have a process that exits with an error code and no message is generated.
 
 ## Chef cookbook
 - Chef cookbook integration
